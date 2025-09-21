@@ -1,2 +1,1 @@
-# casl-backend
-Backend code for DemoApp
+# CASL Backend
